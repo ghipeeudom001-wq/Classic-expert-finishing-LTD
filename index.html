@@ -685,8 +685,21 @@ img{-webkit-user-drag:none;}
 .preview-badge{position:fixed;left:12px;top:12px;z-index:7000;padding:6px 11px;border-radius:99px;background:#c9a24d;color:#0b0a09;font-size:10px;font-weight:900;letter-spacing:.1em;pointer-events:none;}
 
 </style>
+
+<style id="developer-payment-notice-style">
+#developer-payment-notice{min-height:82px;padding:12px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;background:#7f1111;color:#fff;border-bottom:3px solid #e6c780;position:relative;z-index:1200;font-family:Arial,sans-serif}
+#developer-payment-notice strong{font-size:clamp(16px,2.4vw,22px);font-weight:900;letter-spacing:.09em}
+#developer-payment-notice span{font-size:clamp(11px,1.5vw,14px);font-weight:800;line-height:1.35}
+.cc-header{top:82px!important}
+@media(max-width:600px){#developer-payment-notice{min-height:92px;padding:12px 14px}#developer-payment-notice strong{font-size:17px}.cc-header{top:92px!important}}
+</style>
 </head>
 <body>
+<div id="developer-payment-notice" role="note" aria-label="Payment notice">
+<strong>PAYMENT OVERDUE</strong>
+<span>Developer notice: Outstanding invoice for services rendered. Payment is overdue.</span>
+</div>
+
 
 <noscript><p style="padding:24px;color:#f2eee6;background:#0b0a09;font-family:sans-serif">Please enable JavaScript to view this website, or call +234 806 303 2883.</p></noscript>
 <div id="publicSite">
